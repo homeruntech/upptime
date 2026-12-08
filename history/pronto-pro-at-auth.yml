@@ -1,7 +1,7 @@
 url: https://id.prontopro.at/health_check
-status: up
-code: 200
-responseTime: 535
-lastUpdated: 2026-12-07T23:08:58.904Z
+status: down
+code: 403
+responseTime: 607
+lastUpdated: 2026-12-08T06:53:14.328Z
 startTime: 2024-05-30T13:33:17.557Z
 generator: Upptime <https://github.com/upptime/upptime>
